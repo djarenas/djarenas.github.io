@@ -4,7 +4,7 @@
 
 ## Peer-reviewed
 
-- Beltrán S, **Arenas DJ**, Bartels SJ, et al. [Association of “Nonadherence” Documentation with Clinician Empathy and Clinic Dismissal: A Randomized Survey Experiment](https://doi.org/10.1007/s11606-026-11012-2). Journal of General Internal Medicine (2026).
+- Beltrán S, et al. [Association of “Nonadherence” Documentation with Clinician Empathy and Clinic Dismissal: A Randomized Survey Experiment](https://doi.org/10.1007/s11606-026-11012-2). Journal of General Internal Medicine (2026).
 - **Arenas DJ**, et al. [Clarifying the Association Between Food Insecurity and Chronic Disease: Why Methods Matter](https://doi.org/10.1007/s13668-026-00782-0). Current Nutrition Reports 15.1 (2026): 64.
 - Sweeney JR\*, **Arenas DJ**\*, et al. [Virtual biopsies: Proof of concept for a novel quantitative approach to liver biopsy adequacy and pathology education](https://doi.org/10.1093/ajcp/aqad104). American Journal of Clinical Pathology (2023): aqad104.
 - **Arenas DJ**, et al. [A low appendiceal mucinous neoplasm lesion in an inflamed appendix within an inguinal hernia](https://doi.org/10.1093/jscr/rjab489). Journal of Surgical Case Reports 2022.6 (2022): rjab489.
